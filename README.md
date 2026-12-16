@@ -1,0 +1,13 @@
+# Precifica Brasil: regras publicadas
+
+Pacote de regras tributárias usado pelo app Precifica Brasil, publicado aqui para o app se
+atualizar sem reinstalar.
+
+- `regras/pacote.json`: as regras, cada uma com fonte, vigência e status (V conferida, S a confirmar, P pendente).
+- `regras/manifesto.json`: versão, SHA-256 e assinatura Ed25519 do pacote.
+- `regras/chave-publica.pem`: chave pública que confere a assinatura.
+
+O app só usa um pacote baixado daqui se a assinatura conferir com a chave embutida nele.
+Não edite estes arquivos à mão: eles são gerados e assinados a partir do repositório do app.
+
+Conteúdo educativo. Não substitui a orientação de um contador.

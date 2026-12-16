@@ -1,0 +1,285 @@
+{
+  "versao": "2026.12.15-1",
+  "conferidoEm": "2026-12-15",
+  "observacao": "Valores numéricos em texto decimal (fração: 0.04 = 4%). Status: V = conferido em fonte oficial aberta; S = fonte secundária ou oficial não aberta, confirmar; P = pendente, nunca vira número.",
+  "regras": [
+    {
+      "id": "R-01a",
+      "chave": "mei.limite_anual",
+      "descricao": "Limite anual de faturamento do MEI em 2026",
+      "fonte": "LC 123/2006 e gov.br/memp (Teto do MEI); texto do Planalto não aberto nesta revisão",
+      "vigenciaInicio": "2026-01-01",
+      "vigenciaFim": "2026-12-31",
+      "status": "S",
+      "valores": { "limite": "81000" }
+    },
+    {
+      "id": "R-01b",
+      "chave": "mei.limite_anual",
+      "descricao": "Limite anual do MEI em 2027 (LC 238/2026). O art. 3º condiciona a ampliação à lei orçamentária de 2027 a 2029, não localizada",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/Leis/LCP/Lcp238.htm (lida em 15/12/2026)",
+      "vigenciaInicio": "2027-01-01",
+      "vigenciaFim": "2027-12-31",
+      "status": "S",
+      "valores": { "limite": "110000" },
+      "dadosFaltantes": ["Confirmação de que a LOA 2027 considera a renúncia do MEI"]
+    },
+    {
+      "id": "R-01c",
+      "chave": "mei.limite_anual",
+      "descricao": "Limite anual do MEI a partir de 2028 (LC 238/2026), com a mesma condição orçamentária",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/Leis/LCP/Lcp238.htm (lida em 15/12/2026)",
+      "vigenciaInicio": "2028-01-01",
+      "status": "S",
+      "valores": { "limite": "140000" },
+      "dadosFaltantes": ["Confirmação da LOA de 2028"]
+    },
+    {
+      "id": "R-01d",
+      "chave": "mei.tolerancia_excesso",
+      "descricao": "Excesso de até 20% sobre o limite do MEI, com DAS complementar",
+      "fonte": "LC 123/2006, art. 18-A (não aberta nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "status": "S",
+      "valores": { "fracao": "0.20" }
+    },
+    {
+      "id": "R-02a",
+      "chave": "mei.das_mensal",
+      "descricao": "DAS mensal do MEI em 2026: 5% do salário mínimo (R$ 1.621) + R$ 1 de ICMS e/ou R$ 5 de ISS",
+      "fonte": "Portal do Empreendedor / Receita Federal (fonte secundária)",
+      "vigenciaInicio": "2026-01-01",
+      "vigenciaFim": "2026-12-31",
+      "status": "S",
+      "valores": { "comercio_industria": "82.05", "servicos": "86.05", "ambos": "87.05" }
+    },
+    {
+      "id": "R-02b",
+      "chave": "mei.das_mensal",
+      "descricao": "DAS mensal do MEI em 2027: depende do salário mínimo de 2027, ainda não decretado",
+      "fonte": "Sem fonte oficial. Secundária: https://www.meucontadoronline.com.br/blog/das-do-mei-em-2027-quanto-vai-pagar-cbs-ibs/",
+      "vigenciaInicio": "2027-01-01",
+      "status": "P",
+      "dadosFaltantes": ["Decreto do salário mínimo de 2027", "Valor da parcela fixa de CBS/IBS no DAS do MEI"]
+    },
+    {
+      "id": "R-03-I",
+      "chave": "simples.anexo.I",
+      "descricao": "Simples Nacional, Anexo I (comércio): faixas, alíquotas nominais e parcelas a deduzir",
+      "fonte": "LC 123/2006, Anexo I (https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm, não aberta nesta revisão); CGSN 196/2026 manteve as nominais em 2027 (fonte secundária)",
+      "vigenciaInicio": "2018-01-01",
+      "status": "S",
+      "valores": {
+        "1.ate": "180000", "1.nominal": "0.04", "1.deduzir": "0",
+        "2.ate": "360000", "2.nominal": "0.073", "2.deduzir": "5940",
+        "3.ate": "720000", "3.nominal": "0.095", "3.deduzir": "13860",
+        "4.ate": "1800000", "4.nominal": "0.107", "4.deduzir": "22500",
+        "5.ate": "3600000", "5.nominal": "0.143", "5.deduzir": "87300",
+        "6.ate": "4800000", "6.nominal": "0.19", "6.deduzir": "378000"
+      }
+    },
+    {
+      "id": "R-03-II",
+      "chave": "simples.anexo.II",
+      "descricao": "Simples Nacional, Anexo II (indústria)",
+      "fonte": "LC 123/2006, Anexo II (não aberta nesta revisão)",
+      "vigenciaInicio": "2018-01-01",
+      "status": "S",
+      "valores": {
+        "1.ate": "180000", "1.nominal": "0.045", "1.deduzir": "0",
+        "2.ate": "360000", "2.nominal": "0.078", "2.deduzir": "5940",
+        "3.ate": "720000", "3.nominal": "0.10", "3.deduzir": "13860",
+        "4.ate": "1800000", "4.nominal": "0.112", "4.deduzir": "22500",
+        "5.ate": "3600000", "5.nominal": "0.147", "5.deduzir": "85500",
+        "6.ate": "4800000", "6.nominal": "0.30", "6.deduzir": "720000"
+      }
+    },
+    {
+      "id": "R-03-III",
+      "chave": "simples.anexo.III",
+      "descricao": "Simples Nacional, Anexo III (serviços, inclusive Anexo V com fator R de 28% ou mais)",
+      "fonte": "LC 123/2006, Anexo III (não aberta nesta revisão)",
+      "vigenciaInicio": "2018-01-01",
+      "status": "S",
+      "valores": {
+        "1.ate": "180000", "1.nominal": "0.06", "1.deduzir": "0",
+        "2.ate": "360000", "2.nominal": "0.112", "2.deduzir": "9360",
+        "3.ate": "720000", "3.nominal": "0.135", "3.deduzir": "17640",
+        "4.ate": "1800000", "4.nominal": "0.16", "4.deduzir": "35640",
+        "5.ate": "3600000", "5.nominal": "0.21", "5.deduzir": "125640",
+        "6.ate": "4800000", "6.nominal": "0.33", "6.deduzir": "648000"
+      }
+    },
+    {
+      "id": "R-03-IV",
+      "chave": "simples.anexo.IV",
+      "descricao": "Simples Nacional, Anexo IV (serviços com INSS patronal fora do DAS)",
+      "fonte": "LC 123/2006, Anexo IV (não aberta nesta revisão)",
+      "vigenciaInicio": "2018-01-01",
+      "status": "S",
+      "valores": {
+        "1.ate": "180000", "1.nominal": "0.045", "1.deduzir": "0",
+        "2.ate": "360000", "2.nominal": "0.09", "2.deduzir": "8100",
+        "3.ate": "720000", "3.nominal": "0.102", "3.deduzir": "12420",
+        "4.ate": "1800000", "4.nominal": "0.14", "4.deduzir": "39780",
+        "5.ate": "3600000", "5.nominal": "0.22", "5.deduzir": "183780",
+        "6.ate": "4800000", "6.nominal": "0.33", "6.deduzir": "828000"
+      }
+    },
+    {
+      "id": "R-03-V",
+      "chave": "simples.anexo.V",
+      "descricao": "Simples Nacional, Anexo V (serviços com fator R abaixo de 28%)",
+      "fonte": "LC 123/2006, Anexo V (não aberta nesta revisão)",
+      "vigenciaInicio": "2018-01-01",
+      "status": "S",
+      "valores": {
+        "1.ate": "180000", "1.nominal": "0.155", "1.deduzir": "0",
+        "2.ate": "360000", "2.nominal": "0.18", "2.deduzir": "4500",
+        "3.ate": "720000", "3.nominal": "0.195", "3.deduzir": "9900",
+        "4.ate": "1800000", "4.nominal": "0.205", "4.deduzir": "17100",
+        "5.ate": "3600000", "5.nominal": "0.23", "5.deduzir": "62100",
+        "6.ate": "4800000", "6.nominal": "0.305", "6.deduzir": "540000"
+      }
+    },
+    {
+      "id": "R-04a",
+      "chave": "simples.puro",
+      "descricao": "Simples em 2026: PIS e Cofins dentro do DAS; IBS/CBS de teste não se aplicam ao optante",
+      "fonte": "Receita Federal, notícia de 01/09/2026; Portal do Simples, Perguntas e Respostas",
+      "vigenciaInicio": "2026-01-01",
+      "vigenciaFim": "2026-12-31",
+      "status": "S"
+    },
+    {
+      "id": "R-04b",
+      "chave": "simples.puro",
+      "descricao": "Simples puro em 2027: CBS e IBS no DAS no lugar de PIS/Cofins; nominais iguais (Resolução CGSN 196/2026). A alíquota informada precisa refletir a tabela nova",
+      "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria (existência V; percentuais da partilha vindos de fonte secundária)",
+      "vigenciaInicio": "2027-01-01",
+      "status": "S"
+    },
+    {
+      "id": "R-05",
+      "chave": "simples.hibrido.das_sem_ibscbs",
+      "descricao": "Simples híbrido: alíquota do DAS sem IBS/CBS (pergunta 9 ao contador)",
+      "fonte": "Sem fonte oficial que defina o cálculo",
+      "vigenciaInicio": "2027-01-01",
+      "status": "P",
+      "dadosFaltantes": ["Como calcular a guia do DAS sem IBS/CBS (pergunta 9 ao contador)", "Créditos de IBS/CBS das compras", "Percentual das vendas para empresas"]
+    },
+    {
+      "id": "R-06",
+      "chave": "presumido.pis_cofins",
+      "descricao": "Lucro Presumido 2026: PIS 0,65% e Cofins 3% cumulativos",
+      "fonte": "Leis 9.718/1998 e 10.833/2003 (não abertas nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "vigenciaFim": "2026-12-31",
+      "status": "S",
+      "valores": { "pis": "0.0065", "cofins": "0.03" }
+    },
+    {
+      "id": "R-07a",
+      "chave": "presumido.presuncao.servicos",
+      "descricao": "Presunção do Lucro Presumido para serviços em geral (IRPJ e CSLL)",
+      "fonte": "Lei 9.249/1995 (não aberta nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "status": "S",
+      "valores": { "irpj": "0.32", "csll": "0.32" }
+    },
+    {
+      "id": "R-07b",
+      "chave": "presumido.presuncao.comercio",
+      "descricao": "Presunção do Lucro Presumido para comércio e indústria (IRPJ 8%, CSLL 12%)",
+      "fonte": "Lei 9.249/1995 (não aberta nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "status": "S",
+      "valores": { "irpj": "0.08", "csll": "0.12" }
+    },
+    {
+      "id": "R-07c",
+      "chave": "presumido.irpj_csll",
+      "descricao": "IRPJ 15% (adicional de 10% sobre a base acima de R$ 20 mil por mês) e CSLL 9%. O MVP só calcula receita anual de até R$ 5 milhões (LC 224/2025 e LC 239/2026)",
+      "fonte": "Lei 9.249/1995; LC 224/2025; LC 239/2026 (não abertas nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "status": "S",
+      "valores": { "irpj": "0.15", "adicional": "0.10", "limiteAdicionalMensal": "20000", "csll": "0.09", "receitaAnualMaxima": "5000000" }
+    },
+    {
+      "id": "R-07d",
+      "chave": "presumido.base_com_ibscbs",
+      "descricao": "Lucro Presumido 2027: se IBS e CBS destacados entram na base presumida (pergunta 7 ao contador)",
+      "fonte": "Sem fonte oficial que resolva",
+      "vigenciaInicio": "2027-01-01",
+      "status": "P",
+      "dadosFaltantes": ["Resposta do contador à pergunta 7", "Créditos de CBS/IBS das compras"]
+    },
+    {
+      "id": "R-08a",
+      "chave": "cbs.referencia",
+      "descricao": "Alíquota de referência da CBS em 2027",
+      "fonte": "Resolução do Senado nº 61/2026: https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html (lida em 15/12/2026)",
+      "vigenciaInicio": "2027-01-01",
+      "vigenciaFim": "2027-12-31",
+      "status": "V",
+      "valores": { "aliquota": "0.105" }
+    },
+    {
+      "id": "R-08b",
+      "chave": "cbs.cobrada",
+      "descricao": "CBS cobrada em 2027 e 2028: referência menos 0,1 ponto (LC 214, art. 347)",
+      "fonte": "LC 214/2025, art. 347 (não conferido no Planalto); https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/cbs-10-4-2027-2028-lc-214/ (secundária)",
+      "vigenciaInicio": "2027-01-01",
+      "vigenciaFim": "2028-12-31",
+      "status": "S",
+      "valores": { "aliquota": "0.104" }
+    },
+    {
+      "id": "R-08c",
+      "chave": "ibs.teste",
+      "descricao": "IBS de teste em 2027 e 2028: 0,05% estadual + 0,05% municipal",
+      "fonte": "LC 214/2025 (fonte secundária)",
+      "vigenciaInicio": "2027-01-01",
+      "vigenciaFim": "2028-12-31",
+      "status": "S",
+      "valores": { "aliquota": "0.001" }
+    },
+    {
+      "id": "R-08d",
+      "chave": "iss.base_2027",
+      "descricao": "ISS em 2027: se incide sobre o valor com ou sem IBS/CBS (pergunta 8 ao contador)",
+      "fonte": "Sem fonte oficial que resolva",
+      "vigenciaInicio": "2027-01-01",
+      "status": "P",
+      "dadosFaltantes": ["Resposta do contador à pergunta 8"]
+    },
+    {
+      "id": "R-09",
+      "chave": "real.pis_cofins",
+      "descricao": "Lucro Real 2026: PIS 1,65% + Cofins 7,6% não cumulativos, com crédito sobre insumos",
+      "fonte": "Leis 10.637/2002 e 10.833/2003 (não abertas nesta revisão)",
+      "vigenciaInicio": "2026-01-01",
+      "vigenciaFim": "2026-12-31",
+      "status": "S",
+      "valores": { "aliquota": "0.0925" }
+    },
+    {
+      "id": "R-09b",
+      "chave": "real.irpj_csll_simplificado",
+      "descricao": "Lucro Real: IRPJ + CSLL estimados em 24% do lucro antes do imposto, sem adicional (simplificação, pergunta 2 ao contador)",
+      "fonte": "Simplificação do app (pergunta 2 ao contador)",
+      "vigenciaInicio": "2026-01-01",
+      "status": "S",
+      "valores": { "aliquota": "0.24" }
+    },
+    {
+      "id": "R-13",
+      "chave": "imposto_seletivo",
+      "descricao": "Imposto Seletivo (MP 1.399/2026): conversão em lei não confirmada. Fora do MVP",
+      "fonte": "https://atlaspublico.com.br/analises/imposto-seletivo-2027-mp-1399 (secundária)",
+      "vigenciaInicio": "2027-02-02",
+      "status": "P",
+      "dadosFaltantes": ["Lei de conversão da MP 1.399/2026"]
+    }
+  ]
+}
