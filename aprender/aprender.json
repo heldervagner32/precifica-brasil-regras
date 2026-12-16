@@ -1,0 +1,981 @@
+{
+  "versao": "2026.12.16-1",
+  "conferidoEm": "2026-12-16",
+  "observacao": "Conteúdo do Aprender. Números vêm do pacote de regras; fatos sem fonte oficial aparecem com 'confirme'. Ainda sem revisão de contador.",
+  "fontes": [
+    {
+      "id": "gov-mei-registro",
+      "nome": "gov.br: Realizar registro como Microempreendedor Individual (MEI)",
+      "url": "https://www.gov.br/pt-br/servicos/realizar-registro-como-microempreendedor-individual-mei",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2025-12-15",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "gov-dasn",
+      "nome": "gov.br: Declarar receita bruta anual para o MEI (DASN-SIMEI)",
+      "url": "https://www.gov.br/pt-br/servicos/declarar-receita-bruta-anual-para-o-mei",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2026-07-27",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "receita-pgmei",
+      "nome": "Receita Federal: Manual do PGMEI (gerador do DAS do MEI)",
+      "url": "https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/manual_pgmei_2018.pdf",
+      "tipo": "OFICIAL",
+      "publicadaEm": "",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "nfse-mei",
+      "nome": "gov.br NFS-e: legislação aplicável ao MEI (Resolução CGSN nº 169/2022)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/legislacao-aplicavel-ao-mei",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2023-10-31",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "redesim",
+      "nome": "gov.br Redesim: Abrir CNPJ",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/redesim/abrir-cnpj",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2024-04-06",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "agencia-golpe",
+      "nome": "Agência Gov: mensagens de cancelamento de CNPJ para MEIs são falsas",
+      "url": "https://agenciagov.ebc.com.br/noticias/202504/mensagens-de-cancelamento-de-cnpj-para-meis-sao-falsas",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2025-04-30",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "agencia-reforma-2027",
+      "nome": "Agência Gov: reforma tributária, regras que valem a partir de 2027",
+      "url": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2026-11-26",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "senado-cronograma",
+      "nome": "Agência Senado: novos tributos começam a ser testados em 2026 e transição vai até 2033",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/12/16/novos-tributos-comecam-a-ser-testados-em-2026-e-transicao-vai-ate-2033",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2024-12-16",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "receita-pgdasd",
+      "nome": "Receita Federal: Manual do PGDAS-D (versão de 13/11/2026)",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/MANUAL_PGDAS-D_2018_V4.pdf",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2026-11-13",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "cfc-registro",
+      "nome": "Conselho Federal de Contabilidade: como consultar o registro de um profissional",
+      "url": "https://cfc.org.br/?p=54803",
+      "tipo": "OFICIAL",
+      "publicadaEm": "2023-07-14",
+      "conferidoEm": "2026-12-16"
+    },
+    {
+      "id": "sebrae-sala",
+      "nome": "Agência Sebrae: Sala do Empreendedor",
+      "url": "https://agenciasebrae.com.br/cultura-empreendedora/sala-do-empreendedor-e-referencia-de-atendimento-para-pequenos-negocios-no-pais",
+      "tipo": "INSTITUCIONAL",
+      "publicadaEm": "2022-12-12",
+      "conferidoEm": "2026-12-16"
+    }
+  ],
+  "trilhas": [
+    {
+      "id": "A",
+      "titulo": "Precificar na prática",
+      "resumo": "Faça a conta junto com o app, com exemplos de vários ramos.",
+      "licoes": [
+        {
+          "id": "a1",
+          "titulo": "A conta do preço, passo a passo",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup",
+            "despesa-fixa"
+          ],
+          "blocos": [
+            {
+              "titulo": "A fórmula",
+              "texto": "Preço = (custo + despesa fixa por unidade) ÷ (um menos a soma dos percentuais sobre o preço). Tributos, taxas, comissão e lucro entram juntos nessa soma.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Margem é sobre o preço",
+              "texto": "A margem é a parte do preço de venda que vira lucro. Markup é quanto o preço está acima do custo. São números diferentes para o mesmo preço.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Despesa fixa por unidade",
+              "texto": "Aluguel, internet e salários fixos não somem: divida o total do mês pelas vendas previstas e some ao custo de cada item.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "lerMais": [
+            {
+              "titulo": "Quando a conta não fecha",
+              "texto": "Se a soma dos percentuais chega perto do preço inteiro, nenhum preço cobre a conta. O app avisa e não inventa um preço.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Sei o custo de cada item, com frete.",
+            "Somei as despesas fixas do mês.",
+            "Sei quantas vendas faço por mês.",
+            "Escolhi a margem que quero."
+          ]
+        },
+        {
+          "id": "a-ex-acessorios",
+          "titulo": "Faça junto: loja de acessórios",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup"
+          ],
+          "blocos": [
+            {
+              "titulo": "Exemplo fictício",
+              "texto": "O exemplo usa dados inventados. Os impostos saem do pacote de regras do app, com fonte e data. No fim, faça a mesma conta com o seu produto.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "exemplo": true
+            }
+          ],
+          "exemplo": {
+            "ramo": "Loja de acessórios",
+            "descricao": "Capinha de celular: custo R$ 18,00 com frete; despesas do mês R$ 900,00; 300 vendas no mês; margem de 25%; metade no crédito (taxa 3,5%) e metade no Pix (sem taxa).",
+            "dados": {
+              "regime": "MEI",
+              "ano": 2026,
+              "atividade": "COMERCIO",
+              "pixTaxa": "0",
+              "custo": "18",
+              "despesaFixa": "900",
+              "vendas": "300",
+              "margem": "25",
+              "creditoTaxa": "3,5",
+              "creditoParte": "50",
+              "pixParte": "50"
+            }
+          }
+        },
+        {
+          "id": "a-ex-salao",
+          "titulo": "Faça junto: salão e estética",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup"
+          ],
+          "blocos": [
+            {
+              "titulo": "Exemplo fictício",
+              "texto": "O exemplo usa dados inventados. Os impostos saem do pacote de regras do app, com fonte e data. No fim, faça a mesma conta com o seu produto.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "exemplo": true
+            }
+          ],
+          "exemplo": {
+            "ramo": "Salão e estética",
+            "descricao": "Escova: material R$ 12,00; despesas do mês R$ 1.500,00; 120 atendimentos no mês; margem de 25%; 40% no débito (taxa 1,5%) e 60% no Pix.",
+            "dados": {
+              "regime": "MEI",
+              "ano": 2026,
+              "atividade": "SERVICO",
+              "pixTaxa": "0",
+              "custo": "12",
+              "despesaFixa": "1500",
+              "vendas": "120",
+              "margem": "25",
+              "debitoTaxa": "1,5",
+              "debitoParte": "40",
+              "pixParte": "60"
+            }
+          }
+        },
+        {
+          "id": "a-ex-marmitas",
+          "titulo": "Faça junto: marmitas",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup"
+          ],
+          "blocos": [
+            {
+              "titulo": "Exemplo fictício",
+              "texto": "O exemplo usa dados inventados. Os impostos saem do pacote de regras do app, com fonte e data. No fim, faça a mesma conta com o seu produto.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "exemplo": true
+            }
+          ],
+          "exemplo": {
+            "ramo": "Marmitas",
+            "descricao": "Marmita: ingredientes e embalagem R$ 9,00; despesas do mês R$ 1.200,00; 600 marmitas no mês; margem de 20%; 30% no crédito (taxa 3%) e 70% no Pix.",
+            "dados": {
+              "regime": "MEI",
+              "ano": 2026,
+              "atividade": "INDUSTRIA",
+              "pixTaxa": "0",
+              "custo": "9",
+              "despesaFixa": "1200",
+              "vendas": "600",
+              "margem": "20",
+              "creditoTaxa": "3",
+              "creditoParte": "30",
+              "pixParte": "70"
+            }
+          }
+        },
+        {
+          "id": "a-ex-assistencia",
+          "titulo": "Faça junto: assistência técnica",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup"
+          ],
+          "blocos": [
+            {
+              "titulo": "Exemplo fictício",
+              "texto": "O exemplo usa dados inventados. Os impostos saem do pacote de regras do app, com fonte e data. No fim, faça a mesma conta com o seu produto.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "exemplo": true
+            }
+          ],
+          "exemplo": {
+            "ramo": "Assistência técnica",
+            "descricao": "Troca de tela: peça R$ 150,00; despesas do mês R$ 1.000,00; 60 serviços no mês; margem de 25%; 70% no crédito (taxa 3%) e 30% no Pix.",
+            "dados": {
+              "regime": "MEI",
+              "ano": 2026,
+              "atividade": "SERVICO",
+              "pixTaxa": "0",
+              "custo": "150",
+              "despesaFixa": "1000",
+              "vendas": "60",
+              "margem": "25",
+              "creditoTaxa": "3",
+              "creditoParte": "70",
+              "pixParte": "30"
+            }
+          }
+        },
+        {
+          "id": "a-ex-hora",
+          "titulo": "Faça junto: serviço por hora",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup"
+          ],
+          "blocos": [
+            {
+              "titulo": "Exemplo fictício",
+              "texto": "O exemplo usa dados inventados. Os impostos saem do pacote de regras do app, com fonte e data. No fim, faça a mesma conta com o seu produto.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "exemplo": true
+            }
+          ],
+          "exemplo": {
+            "ramo": "Serviço por hora",
+            "descricao": "Projeto de duas horas de um designer no Simples (Anexo III): custo das horas R$ 80,00; despesas do mês R$ 600,00; 40 projetos no mês; faturamento dos últimos 12 meses R$ 180.000,00; margem de 30%; tudo no Pix.",
+            "dados": {
+              "regime": "SIMPLES_PURO",
+              "ano": 2026,
+              "atividade": "SERVICO",
+              "custo": "80",
+              "despesaFixa": "600",
+              "vendas": "40",
+              "margem": "30",
+              "pixTaxa": "0",
+              "pixParte": "100",
+              "simplesPeloContador": false,
+              "anexo": "III",
+              "rbt12": "180000"
+            }
+          }
+        },
+        {
+          "id": "a-erros",
+          "titulo": "Erros comuns ao dar preço",
+          "minutos": 3,
+          "termos": [
+            "margem",
+            "markup",
+            "despesa-fixa"
+          ],
+          "blocos": [
+            {
+              "titulo": "Confundir margem com markup",
+              "texto": "Somar a margem em cima do custo dá um markup, e o lucro sai menor que o esperado.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Esquecer taxa de cartão ou Pix",
+              "texto": "A taxa da maquininha e a do Pix saem do preço. Sem elas, cada venda no cartão come parte do lucro.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Não ratear despesa fixa",
+              "texto": "Despesa fixa que não entra no preço é paga com o lucro, ou com o seu bolso.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Ignorar comissão e frete de marketplace",
+              "texto": "Marketplace e delivery cobram comissão e às vezes frete e taxa fixa por venda. O preço do canal precisa cobrir isso.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Preço igual para todos os canais",
+              "texto": "Cada canal tem custo diferente. O mesmo preço em todos pode dar lucro na loja e prejuízo no aplicativo.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Usei margem sobre o preço.",
+            "Coloquei as taxas de pagamento.",
+            "Rateei as despesas fixas.",
+            "Conferi a comissão de cada canal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titulo": "Formalizar o negócio",
+      "resumo": "Abrir MEI ou microempresa, sem cair em golpe.",
+      "licoes": [
+        {
+          "id": "b-mei",
+          "titulo": "Quem pode ser MEI",
+          "minutos": 3,
+          "termos": [
+            "das",
+            "cnae"
+          ],
+          "blocos": [
+            {
+              "titulo": "Atividade permitida",
+              "texto": "A atividade precisa estar nas tabelas do Anexo XI da Resolução CGSN que lista as ocupações permitidas ao MEI.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ]
+            },
+            {
+              "titulo": "Limite de faturamento",
+              "texto": "O faturamento do ano precisa ficar dentro do limite. No pacote de regras: em 2026, {{reais:mei.limite_anual@2026:limite}}. Em 2027, {{reais:mei.limite_anual@2027:limite}}, ampliação que depende da lei orçamentária.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ]
+            },
+            {
+              "titulo": "Outra empresa",
+              "texto": "Não participar como sócio, administrador ou titular de outra empresa.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ]
+            },
+            {
+              "titulo": "Empregado",
+              "texto": "Contratar no máximo um empregado.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ]
+            }
+          ],
+          "checklist": [
+            "Minha atividade está na lista do MEI.",
+            "Meu faturamento cabe no limite.",
+            "Não sou sócio de outra empresa."
+          ]
+        },
+        {
+          "id": "b-abrir-mei",
+          "titulo": "Como abrir o MEI e o que vem depois",
+          "minutos": 4,
+          "termos": [
+            "das",
+            "dasn",
+            "nfse"
+          ],
+          "blocos": [
+            {
+              "titulo": "Onde abrir",
+              "texto": "O registro é feito no Portal do Empreendedor, com conta gov.br nível prata ou ouro. O serviço é gratuito.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ]
+            },
+            {
+              "titulo": "Guia mensal (DAS)",
+              "texto": "Todo mês o MEI paga o DAS, gerado no PGMEI, no site da Receita Federal. O vencimento aparece na guia.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "receita-pgmei"
+              ]
+            },
+            {
+              "titulo": "Declaração anual",
+              "texto": "Uma vez por ano o MEI envia a declaração de faturamento (DASN-SIMEI). Ela também é gratuita.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-dasn"
+              ]
+            },
+            {
+              "titulo": "Nota fiscal de serviço",
+              "texto": "Quem presta serviço emite a nota fiscal de serviço no padrão nacional (NFS-e).",
+              "tipo": "TEXTO",
+              "fontes": [
+                "nfse-mei"
+              ]
+            },
+            {
+              "titulo": "Alvará e licenças",
+              "texto": "Alvará e licenças dependem da prefeitura e da atividade. Pergunte na Sala do Empreendedor ou na prefeitura.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "redesim"
+              ],
+              "confirme": true
+            }
+          ],
+          "lerMais": [
+            {
+              "titulo": "Alerta de golpe",
+              "texto": "A Receita não cobra por SMS ou WhatsApp. O DAS só sai dos canais oficiais: Portal do Empreendedor, e-CAC e App MEI. Site ou boleto que cobra para abrir MEI não é do governo.",
+              "tipo": "ALERTA",
+              "fontes": [
+                "agencia-golpe",
+                "gov-mei-registro"
+              ]
+            }
+          ],
+          "checklist": [
+            "Tenho conta gov.br prata ou ouro.",
+            "Sei gerar o DAS no canal oficial.",
+            "Anotei a época da declaração anual.",
+            "Perguntei na prefeitura sobre alvará."
+          ]
+        },
+        {
+          "id": "b-me",
+          "titulo": "Microempresa: quando e como abrir",
+          "minutos": 4,
+          "termos": [
+            "cnae"
+          ],
+          "blocos": [
+            {
+              "titulo": "Quando é preciso",
+              "texto": "Costuma ser o caminho quando o faturamento passa do limite do MEI, a atividade não é permitida ao MEI ou o negócio terá sócio.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "gov-mei-registro"
+              ],
+              "confirme": true
+            },
+            {
+              "titulo": "Tipos de empresa",
+              "texto": "Os tipos mais comuns são empresário individual, sociedade limitada unipessoal (um dono, sem misturar o patrimônio pessoal) e sociedade limitada (dois ou mais sócios). A escolha muda a responsabilidade pelas dívidas.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Passo a passo",
+              "texto": "Primeiro a consulta de viabilidade (o endereço e a atividade podem funcionar ali), depois o registro com o CNPJ, depois as licenças. Tudo pela Redesim.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "redesim"
+              ]
+            },
+            {
+              "titulo": "Depois do CNPJ",
+              "texto": "Inscrição estadual (comércio e indústria), inscrição municipal (serviços), certificado digital e escolha do regime tributário costumam vir em seguida, com o contador.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Sei por que preciso de ME.",
+            "Escolhi o tipo de empresa com o contador.",
+            "Fiz a consulta de viabilidade."
+          ]
+        },
+        {
+          "id": "b-quem",
+          "titulo": "Quem procurar",
+          "minutos": 2,
+          "blocos": [
+            {
+              "titulo": "Sala do Empreendedor",
+              "texto": "A Sala do Empreendedor é um espaço da prefeitura, com apoio do Sebrae, que orienta sobre formalização, alteração e baixa de empresas, e ajuda com a declaração do MEI.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "sebrae-sala"
+              ],
+              "confirme": true
+            },
+            {
+              "titulo": "Contador com registro",
+              "texto": "O contador precisa de registro ativo no CRC. Dá para consultar no site do Conselho Federal de Contabilidade e pedir a certidão de habilitação profissional antes de contratar.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "cfc-registro"
+              ]
+            },
+            {
+              "titulo": "Junta Comercial",
+              "texto": "O registro de empresas (fora do MEI) é feito na Junta Comercial do estado, pela Redesim.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "redesim"
+              ],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Consultei o registro do contador no CFC.",
+            "Pedi a certidão de habilitação.",
+            "Sei onde fica a Sala do Empreendedor da minha cidade."
+          ]
+        },
+        {
+          "id": "b-contador",
+          "titulo": "O que levar ao contador",
+          "minutos": 2,
+          "blocos": [
+            {
+              "titulo": "Checklist",
+              "texto": "Uma lista para a primeira conversa. Leve o que tiver; o contador diz o que falta.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Documento de identidade e CPF.",
+            "Comprovante de endereço do negócio.",
+            "O que vou vender ou que serviço vou prestar.",
+            "Faturamento previsto por mês.",
+            "Se terei sócio ou empregado.",
+            "Despesas fixas do mês.",
+            "Como recebo: cartão, Pix, marketplace."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "titulo": "Regimes tributários a fundo",
+      "resumo": "MEI, Simples, Presumido, Real e o que muda até 2033. Pontos para conversar com o contador, nunca recomendação.",
+      "licoes": [
+        {
+          "id": "c-mei",
+          "titulo": "MEI por dentro",
+          "minutos": 3,
+          "termos": [
+            "das",
+            "dasn"
+          ],
+          "blocos": [
+            {
+              "titulo": "Guia fixa",
+              "texto": "O MEI paga um valor fixo por mês, não um percentual sobre a venda. No pacote: {{reais:mei.das_mensal@2026:comercio_industria}} para comércio e indústria, {{reais:mei.das_mensal@2026:servicos}} para serviços, em 2026. Para 2027: {{reais:mei.das_mensal@2027:comercio_industria}}.",
+              "tipo": "TEXTO",
+              "fontes": []
+            },
+            {
+              "titulo": "Ano de abertura",
+              "texto": "O limite do ano é proporcional aos meses de atividade no ano em que o MEI abre.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ]
+        },
+        {
+          "id": "c-simples",
+          "titulo": "Simples Nacional: anexos, faixas e fator R",
+          "minutos": 5,
+          "termos": [
+            "rbt12",
+            "fator-r",
+            "das",
+            "monofasico"
+          ],
+          "blocos": [
+            {
+              "titulo": "Uma guia, várias faixas",
+              "texto": "O Simples junta vários tributos numa guia mensal (DAS). A alíquota depende da receita dos últimos doze meses (RBT12) e do anexo da atividade.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "receita-pgdasd"
+              ]
+            },
+            {
+              "titulo": "Fator R",
+              "texto": "O fator R é a folha de salários dos últimos doze meses dividida pela RBT12. Ele vale para atividades dos Anexos III e V e pode mudar o anexo usado.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "receita-pgdasd"
+              ]
+            },
+            {
+              "titulo": "Sublimite estadual",
+              "texto": "Acima do sublimite do estado, ICMS e ISS deixam de ser pagos dentro do DAS.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "receita-pgdasd"
+              ]
+            },
+            {
+              "titulo": "Substituição tributária e monofásico",
+              "texto": "Receita de produto com substituição tributária ou tributação monofásica é informada separada no PGDAS-D, para não pagar o mesmo tributo duas vezes.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "receita-pgdasd"
+              ]
+            }
+          ],
+          "lerMais": [
+            {
+              "titulo": "Onde estão os números",
+              "texto": "Faixas e alíquotas de cada anexo ficam no pacote de regras do app, com a fonte de cada número. Confira a sua faixa com o contador.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ]
+        },
+        {
+          "id": "c-presumido",
+          "titulo": "Lucro Presumido",
+          "minutos": 3,
+          "termos": [
+            "cumulativo"
+          ],
+          "blocos": [
+            {
+              "titulo": "Presunção por atividade",
+              "texto": "O imposto de renda e a CSLL usam um lucro presumido, um percentual da receita que muda com a atividade. No pacote, para comércio: IRPJ {{pct:presumido.presuncao.comercio@2026:irpj}} e CSLL {{pct:presumido.presuncao.comercio@2026:csll}} da receita.",
+              "tipo": "TEXTO",
+              "fontes": []
+            },
+            {
+              "titulo": "Adicional do IRPJ",
+              "texto": "Acima de um limite mensal de lucro presumido há o adicional do IRPJ ({{pct:presumido.irpj_csll@2026:adicional}} sobre o que passar de {{reais:presumido.irpj_csll@2026:limiteAdicionalMensal}} por mês, no pacote).",
+              "tipo": "TEXTO",
+              "fontes": []
+            },
+            {
+              "titulo": "PIS e Cofins até 2026",
+              "texto": "Em 2026 PIS e Cofins seguem no modo cumulativo ({{pct:presumido.pis_cofins@2026:pis}} e {{pct:presumido.pis_cofins@2026:cofins}} no pacote). Em 2027 PIS e Cofins acabam e entra a CBS.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "agencia-reforma-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c-real",
+          "titulo": "Lucro Real",
+          "minutos": 3,
+          "termos": [
+            "credito"
+          ],
+          "blocos": [
+            {
+              "titulo": "Lucro de verdade",
+              "texto": "O imposto de renda e a CSLL são calculados sobre o lucro contábil de verdade, por isso a contabilidade precisa estar em dia.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Créditos",
+              "texto": "PIS e Cofins não cumulativos permitem descontar créditos de parte das compras. O app usa uma conta simplificada e avisa quando o resultado é aproximado.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ]
+        },
+        {
+          "id": "c-hibrido",
+          "titulo": "Simples híbrido (2027)",
+          "minutos": 2,
+          "termos": [
+            "credito"
+          ],
+          "blocos": [
+            {
+              "titulo": "Como funciona",
+              "texto": "A partir de 2027 o Simples continua. Quem escolher o modo híbrido paga CBS e IBS fora do DAS e pode gerar crédito para clientes empresas.",
+              "tipo": "TEXTO",
+              "fontes": [
+                "agencia-reforma-2027"
+              ]
+            },
+            {
+              "titulo": "No app",
+              "texto": "O app ainda não calcula o híbrido. No pacote de regras: {{pct:simples.hibrido.das_sem_ibscbs@2027:aliquota}}.",
+              "tipo": "TEXTO",
+              "fontes": []
+            }
+          ]
+        },
+        {
+          "id": "c-reforma",
+          "titulo": "Linha do tempo da reforma, 2026 a 2033",
+          "minutos": 3,
+          "termos": [
+            "cbs",
+            "ibs"
+          ],
+          "blocos": [
+            {
+              "titulo": "2026",
+              "texto": "CBS e IBS em teste, destacados na nota fiscal, sem cobrança efetiva.",
+              "tipo": "PASSO",
+              "fontes": [
+                "senado-cronograma"
+              ]
+            },
+            {
+              "titulo": "2027",
+              "texto": "Começa a CBS ({{pct:cbs.cobrada@2027:aliquota}} cobrada, no pacote) e o IBS em teste ({{pct:ibs.teste@2027:aliquota}}). PIS e Cofins acabam. IPI vai a zero, menos na Zona Franca de Manaus. Começa o Imposto Seletivo.",
+              "tipo": "PASSO",
+              "fontes": [
+                "agencia-reforma-2027",
+                "senado-cronograma"
+              ]
+            },
+            {
+              "titulo": "2029 a 2032",
+              "texto": "ICMS e ISS diminuem aos poucos enquanto o IBS cresce.",
+              "tipo": "PASSO",
+              "fontes": [
+                "agencia-reforma-2027"
+              ]
+            },
+            {
+              "titulo": "2033",
+              "texto": "Fim da transição: ICMS e ISS deixam de existir; ficam CBS, IBS e Imposto Seletivo.",
+              "tipo": "PASSO",
+              "fontes": [
+                "senado-cronograma",
+                "agencia-reforma-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c-quando",
+          "titulo": "Quando cada regime costuma ser analisado",
+          "minutos": 3,
+          "blocos": [
+            {
+              "titulo": "Antes de tudo",
+              "texto": "Isto não é recomendação. São pontos para levar ao contador, que olha o seu caso inteiro.",
+              "tipo": "ALERTA",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "MEI",
+              "texto": "Faturamento dentro do limite e atividade permitida ao MEI.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Simples Nacional",
+              "texto": "Folha de pagamento alta em serviço (fator R), produtos com substituição tributária e clientes que são empresas e querem crédito de CBS e IBS a partir de 2027.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Lucro Presumido",
+              "texto": "Margem de lucro real maior que a presumida para a sua atividade.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            },
+            {
+              "titulo": "Lucro Real",
+              "texto": "Margem baixa ou prejuízo, e muitas compras que geram crédito.",
+              "tipo": "TEXTO",
+              "fontes": [],
+              "confirme": true
+            }
+          ],
+          "checklist": [
+            "Levei ao contador o faturamento dos últimos doze meses.",
+            "Levei a folha de pagamento.",
+            "Perguntei se os meus clientes são empresas que usam crédito."
+          ]
+        }
+      ]
+    }
+  ],
+  "glossario": [
+    {
+      "id": "das",
+      "termo": "DAS",
+      "definicao": "Documento de Arrecadação do Simples Nacional: a guia mensal que junta os tributos do MEI e do Simples.",
+      "fontes": [
+        "receita-pgmei",
+        "receita-pgdasd"
+      ]
+    },
+    {
+      "id": "dasn",
+      "termo": "DASN-SIMEI",
+      "definicao": "Declaração anual de faturamento do MEI, gratuita.",
+      "fontes": [
+        "gov-dasn"
+      ]
+    },
+    {
+      "id": "rbt12",
+      "termo": "RBT12",
+      "definicao": "Receita bruta dos doze meses anteriores ao mês de apuração. Define a faixa do Simples.",
+      "fontes": [
+        "receita-pgdasd"
+      ]
+    },
+    {
+      "id": "fator-r",
+      "termo": "Fator R",
+      "definicao": "Folha de salários dos últimos doze meses dividida pela RBT12. Vale para os Anexos III e V do Simples.",
+      "fontes": [
+        "receita-pgdasd"
+      ]
+    },
+    {
+      "id": "cnae",
+      "termo": "CNAE",
+      "definicao": "Código da atividade econômica da empresa. Define se a atividade cabe no MEI e qual anexo do Simples vale.",
+      "confirme": true
+    },
+    {
+      "id": "nfse",
+      "termo": "NFS-e",
+      "definicao": "Nota fiscal de serviço eletrônica. O MEI que presta serviço emite no padrão nacional.",
+      "fontes": [
+        "nfse-mei"
+      ]
+    },
+    {
+      "id": "credito",
+      "termo": "Crédito",
+      "definicao": "Parte do tributo pago na compra que a empresa desconta do tributo da venda.",
+      "confirme": true
+    },
+    {
+      "id": "cumulativo",
+      "termo": "Cumulativo",
+      "definicao": "Modo de PIS e Cofins sem desconto de créditos das compras. Vale até 2026; em 2027 PIS e Cofins acabam.",
+      "fontes": [
+        "agencia-reforma-2027"
+      ],
+      "confirme": true
+    },
+    {
+      "id": "monofasico",
+      "termo": "Monofásico",
+      "definicao": "Tributo cobrado de uma vez no começo da cadeia. Quem revende informa a receita separada no Simples.",
+      "fontes": [
+        "receita-pgdasd"
+      ]
+    },
+    {
+      "id": "por-dentro",
+      "termo": "Por dentro e por fora",
+      "definicao": "Por dentro: o tributo faz parte da própria base de cálculo. Por fora: é somado depois. CBS e IBS são por fora.",
+      "confirme": true
+    },
+    {
+      "id": "cbs",
+      "termo": "CBS",
+      "definicao": "Contribuição sobre Bens e Serviços, federal, que substitui PIS e Cofins a partir de 2027.",
+      "fontes": [
+        "agencia-reforma-2027"
+      ]
+    },
+    {
+      "id": "ibs",
+      "termo": "IBS",
+      "definicao": "Imposto sobre Bens e Serviços, de estados e municípios, que substitui ICMS e ISS até 2033.",
+      "fontes": [
+        "agencia-reforma-2027",
+        "senado-cronograma"
+      ]
+    },
+    {
+      "id": "margem",
+      "termo": "Margem",
+      "definicao": "Parte do preço de venda que sobra como lucro. É sempre sobre o preço.",
+      "confirme": true
+    },
+    {
+      "id": "markup",
+      "termo": "Markup",
+      "definicao": "Quanto o preço está acima do custo. Não é a margem.",
+      "confirme": true
+    },
+    {
+      "id": "despesa-fixa",
+      "termo": "Despesa fixa",
+      "definicao": "Gasto do mês que não muda com cada venda, como aluguel e internet.",
+      "confirme": true
+    }
+  ]
+}

@@ -6,6 +6,7 @@ atualizar sem reinstalar.
 - `regras/pacote.json`: as regras, cada uma com fonte, vigência e status (V conferida, S a confirmar, P pendente).
 - `regras/manifesto.json`: versão, SHA-256 e assinatura Ed25519 do pacote.
 - `regras/chave-publica.pem`: chave pública que confere a assinatura.
+- `aprender/aprender.json` e `aprender/manifesto.json`: conteúdo da aba Aprender, assinado com a mesma chave. Cada fato traz a fonte e a data de conferência.
 
 O app só usa um pacote baixado daqui se a assinatura conferir com a chave embutida nele.
 Não edite estes arquivos à mão: eles são gerados, assinados e publicados automaticamente
