@@ -8,6 +8,7 @@ atualizar sem reinstalar.
 - `regras/chave-publica.pem`: chave pública que confere a assinatura.
 
 O app só usa um pacote baixado daqui se a assinatura conferir com a chave embutida nele.
-Não edite estes arquivos à mão: eles são gerados e assinados a partir do repositório do app.
+Não edite estes arquivos à mão: eles são gerados, assinados e publicados automaticamente
+pelo workflow "Publicar regras" do repositório do app.
 
 Conteúdo educativo. Não substitui a orientação de um contador.
